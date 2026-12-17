@@ -1,0 +1,21 @@
+{
+  "name": "pickleknock",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A single-agent HTTP mailbox with bounded follow-up polling",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "exports": "./pickle.mjs",
+  "scripts": {
+    "test": "node --test pickle.test.mjs",
+    "demo": "node demo.mjs"
+  },
+  "files": [
+    "pickle.mjs",
+    "demo.mjs",
+    "README.md",
+    "LICENSE"
+  ]
+}
